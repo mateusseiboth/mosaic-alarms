@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Alarmes
+Name[en]=Alarms
+Comment=Alarmes
+Comment[en]=Alarms
+Exec=mosaic-alarms
+Icon=/usr/share/mosaic/qml/Mosaic/Controls/icons/clock_alarm.svg
+Categories=Utility;Clock;
