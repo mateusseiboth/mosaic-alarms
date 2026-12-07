@@ -99,7 +99,7 @@ for offset in 0..=7:
 - `src/store.rs`: path, atomic write, reload on change, demo data.
 - `src/sounds.rs`: the sound list.
 - `src/bridge.rs`: the `AlarmClock` QML element.
-- `qml/TimePicker.qml` and `qml/ListPicker.qml` are written to move to mosaic-controls as they are (they only use Theme, Label, Icon, Tilt and AppBar).
+- The time picker and the fields come from mosaic-controls (`TimePicker`, `PickerField`); `qml/ChoicePicker.qml` is the full-screen list with multiple choice used for the repeat days, the sound and the snooze.
 
 Part of Mosaic — see [mosaic-shell](https://github.com/mateusseiboth/mosaic-shell), [mosaic-controls](https://github.com/mateusseiboth/mosaic-controls), [mosaic-settings](https://github.com/mateusseiboth/mosaic-settings) and [mosaic-greeter](https://github.com/mateusseiboth/mosaic-greeter).
 

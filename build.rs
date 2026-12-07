@@ -6,10 +6,8 @@ fn main() {
         "qml/AlarmsPage.qml",
         "qml/AlarmEditPage.qml",
         "qml/AlarmSettingsPage.qml",
-        "qml/TimePicker.qml",
-        "qml/ListPicker.qml",
+        "qml/ChoicePicker.qml",
         "qml/SnoozePicker.qml",
-        "qml/PickerField.qml",
         "qml/Toast.qml",
     ]
     .map(QmlFile::from);

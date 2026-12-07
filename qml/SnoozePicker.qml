@@ -1,7 +1,7 @@
 import QtQuick
 
 // Lista das durações de soneca, usada na edição e nas configurações.
-ListPicker {
+ChoicePicker {
     id: picker
 
     // As mesmas de SNOOZE_OPTIONS em src/alarm.rs.
