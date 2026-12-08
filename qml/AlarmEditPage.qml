@@ -34,7 +34,7 @@ Page {
         return path.split("/").pop()
     }
 
-    function showTimePicker() { timePicker.open(hour, minute) }
+    function showTimePicker() { timePicker.show(hour, minute) }
     function showRepeatPicker() { repeatPicker.open(days) }
     function showSoundPicker() { soundPicker.open([sounds.findIndex(s => s.path === sound)]) }
     function showSnoozePicker() { snoozePicker.openAt(snooze) }
@@ -86,25 +86,25 @@ Page {
             PickerField {
                 width: parent.width
                 header: "hora"
-                value: page.pad(page.hour) + ":" + page.pad(page.minute)
+                text: page.pad(page.hour) + ":" + page.pad(page.minute)
                 onClicked: page.showTimePicker()
             }
             PickerField {
                 width: parent.width
                 header: "repetir"
-                value: page.clock ? page.clock.daysText(JSON.stringify(page.days)) : ""
+                text: page.clock ? page.clock.daysText(JSON.stringify(page.days)) : ""
                 onClicked: page.showRepeatPicker()
             }
             PickerField {
                 width: parent.width
                 header: "som"
-                value: page.findSoundName(page.sound)
+                text: page.findSoundName(page.sound)
                 onClicked: page.showSoundPicker()
             }
             PickerField {
                 width: parent.width
                 header: "soneca"
-                value: snoozePicker.formatMinutes(page.snooze)
+                text: snoozePicker.formatMinutes(page.snooze)
                 onClicked: page.showSnoozePicker()
             }
             TextBox {
@@ -132,7 +132,7 @@ Page {
         }
     }
 
-    ListPicker {
+    ChoicePicker {
         id: repeatPicker
         title: "repetir"
         model: page.dayNames
@@ -140,7 +140,7 @@ Page {
         onAccepted: (indices) => page.days = indices
     }
 
-    ListPicker {
+    ChoicePicker {
         id: soundPicker
         title: "som"
         model: page.sounds.map(s => s.name)

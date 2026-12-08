@@ -32,7 +32,7 @@ Page {
         anchors.top: pageHeader.bottom
         anchors.topMargin: Theme.margin * 2
         header: "duração da soneca"
-        value: snoozePicker.formatMinutes(page.snooze)
+        text: snoozePicker.formatMinutes(page.snooze)
         onClicked: snoozePicker.openAt(page.snooze)
     }
 

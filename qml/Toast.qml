@@ -2,7 +2,8 @@ import QtQuick
 import Mosaic.Controls
 
 // Aviso no alto da tela na cor de destaque, como as notificações do Windows
-// Phone: ícone, título em negrito e a mensagem. Some sozinho; tocar fecha.
+// Phone: ícone, título em negrito e a mensagem, em branco nos dois temas.
+// Some sozinho; tocar fecha.
 Rectangle {
     id: toast
 
@@ -32,13 +33,14 @@ Rectangle {
         anchors.verticalCenter: parent.verticalCenter
         name: toast.icon
         size: 22
+        color: "#ffffff"
     }
 
     Text {
         id: titleText
         anchors { left: glyph.right; leftMargin: Theme.margin; verticalCenter: parent.verticalCenter }
         text: toast.title
-        color: Theme.foreground
+        color: "#ffffff"
         font.family: Theme.fontFamily
         font.pixelSize: Theme.fontSmall
         font.weight: Font.DemiBold
@@ -52,7 +54,7 @@ Rectangle {
         }
         text: toast.message
         elide: Text.ElideRight
-        color: Theme.foreground
+        color: "#ffffff"
         font.family: Theme.fontFamily
         font.pixelSize: Theme.fontSmall
     }

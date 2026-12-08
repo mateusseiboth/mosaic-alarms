@@ -1,12 +1,13 @@
 import QtQuick
 import Mosaic.Controls
 
-// ListPicker do Windows Phone no modo tela cheia: o título em versalete e as
-// opções em letra grande. Escolha única: tocar escolhe e fecha, a opção atual
+// Escolha em tela cheia (o modo tela cheia do ListPicker do Windows Phone),
+// com escolha múltipla, que o ListPicker do Mosaic.Controls não tem: o
+// título em versalete e as opções em letra grande. Escolha única: tocar escolhe e fecha, a opção atual
 // aparece na cor de destaque. Múltipla escolha: caixas de seleção e a AppBar
 // com "concluído" e "cancelar". Voltar fecha sem mudar nada.
 //
-//     ListPicker {
+//     ChoicePicker {
 //         id: repeatPicker
 //         title: "repetir"
 //         model: ["domingo", "segunda-feira", …]
@@ -15,7 +16,7 @@ import Mosaic.Controls
 //     }
 //     repeatPicker.open([1, 3, 5])
 //
-// Cobre o item pai inteiro, como o TimePicker.
+// Cobre o item pai inteiro, como o TimePicker do Mosaic.Controls.
 Item {
     id: picker
 
